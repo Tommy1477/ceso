@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CESO</title>
+    <style>
+        .box{
+            width: auto;
+            height: 700px;
+            background-color: aqua;
+            background-image: url(lounge.jpg);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-start;
+           
+            flex-direction: column;
+            color: white;
+            text-align: center;
+            font-size: 40px;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+
+         .box h1{
+                font-size:80px ;
+                font-weight: 500;
+                font-style: italic;
+                letter-spacing: 10px;
+                text-transform: capitalize;
+                text-shadow: 4px 4px 4px red;
+        }
+        .box1{
+            width: auto;
+            height: 300px;
+            background-color: rgb(241, 84, 6);;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            padding: 5px;
+        } 
+        .box2{
+            width: 40%;
+            height: 200px;
+            background-color: rgb(241, 84, 6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+             font-family: Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            color: white;
+        }
+        .box3{
+            width: 60%;
+            height: 200px;
+            background-color: rgb(241, 84, 6);;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            color: white;
+        }
+        .box4{
+            width: auto;
+            height: 1000px;
+            background-color: whitesmoke;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .box5{
+            width: 60%;
+            height: 100px;
+            background-color: whitesmoke;
+            display: flex;
+            align-items: center;
+            padding: 5px;
+            flex-direction: column;
+            text-align: center;
+            font-size: 40px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            color:  rgb(1, 1, 79);
+        }
+        .box6{
+            width: 90%;
+            height: 600px;
+            background-color: whitesmoke;
+            background-image: url(redriverbank.jpeg);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            border-radius: 10px;
+
+        }
+        .box7{
+            width: 30%;
+            height: 120px;
+            background-color: whitesmoke;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            gap: 3px;
+            padding: 10px;
+
+        }
+        .box8{
+            width: 80%;
+            height: 50px;
+            background-color: whitesmoke;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            color: rgb(1, 1, 79);
+            font-size: 25px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+        .box9{
+            width: 50%;
+            height: 50px;
+            background-color: whitesmoke;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 25px;
+            border: 2px solid  rgb(1, 1, 79);
+            font-size: 15px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            color:  rgb(1, 1, 79);
+        }
+        .box10{
+            width: auto;
+            height: 500px;
+            background-color: rgba(147, 139, 139, 0);
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            flex-direction: column;
+            padding: 10px;
+            gap: 5px;
+        }
+        .box11{
+            width: 40%;
+            height: 100px;
+            background-color: rgba(147, 139, 139, 0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            font-size: 60px;
+            color:  rgb(1, 1, 79);
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            
+        }
+        .box12{
+            width: 100%;
+            height: 400px;
+            background-color: whitesmoke;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 5px;
+            gap: 15px;
+        }
+        .box13{
+            width: 35%;
+            height: 210px;
+            background-color: gold;
+            background-image: url(images/cesologo1.JPG);
+            background-position: center;
+            background-size:cover;
+            background-repeat: no-repeat;
+        }
+        .box14{
+            width: 20%;
+            height: 210px;
+            background-color: springgreen;
+            background-image: url(images/cesologo2.JPG);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .box15{
+            width: 45%;
+            height: 210px;
+            background-color: violet;
+            background-image: url(images/cesologo3.JPG);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .box16{
+            width: 30%;
+            height: 210px;
+            background-color: pink;
+            background-image: url(images/cesologo4.JPG);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .box17{
+            width: auto;
+            height: 150px;
+            background-color: whitesmoke;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            flex-direction: column;
+            padding: 90px;
+            gap: 5px;
+        }
+        .box18{
+            width: 30%;
+            height: 100px;
+            background-color: whitesmoke;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            font-size: 40px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            color: rgb(242, 126, 32);
+        }
+        .box19{
+            width: 90%;
+            height: 100px;
+            background-color: rgb(225, 222, 222);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            gap: 5px;
+        }
+        .box20{
+            width: 30%;
+            height: 80px;
+            background-color: rgba(147, 139, 139, 0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            line-height: 7px;
+            flex-direction: column;
+            font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            color:  rgb(1, 1, 79);
+        }
+        .box21{
+            width: auto;
+            height: 700px;
+            background-color: whitesmoke;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            
+        }
+        .box22{
+            width: 70%;
+            height: 500px;
+            background-color: beige;
+            background-image: url(johnceso.jpeg);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .box23{
+            width: 80%;
+            height: 500px;
+            background-color: whitesmoke;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            flex-direction: column;
+            padding: 5px;
+            gap: 5px;
+        }
+        .box24{
+            width: 70%;
+            height: 300px;
+            background-color: whitesmoke;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            font-size: 45px;
+            padding: 10px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            color: rgb(255, 89, 0);
+        
+
+        }
+        .box25{
+            width: 70%;
+            height: 80px;
+            background-color: whitesmoke;
+            padding: 10px;
+            align-items: center;
+            justify-content: flex-start;
+            font-size: 15px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, 
+            Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            color:   rgb(1, 1, 79);
+        }
+        .box26{
+            width: 35%;
+            height: 30px;
+            background-color: whitesmoke;
+            display: flex;
+            align-self: center;
+            justify-self: center;
+            align-items: center;
+            justify-content: center;
+            margin-right: 220px;
+            margin-top: 20px;
+            padding: 10px;
+            border: 3px solid  rgb(1, 1, 79);
+            border-radius: 30px;
+            font-size: 15px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 
+            Oxygen, Ubuntu, Cantarell, 'Open Sans', 
+            'Helvetica Neue', sans-serif;
+        }
+        .box27{
+            width: auto;
+            height: 600px;
+            background-color: whitesmoke;
+            display: flex;
+            padding: 10px;
+            flex-direction: column;
+            gap: 20px;
+            
+        }
+        .box28{
+            width: 30%;
+            height: 150px;
+            background-color: rgba(147, 139, 139, 0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 10px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-size: 60px;
+            color:   rgb(1, 1, 79);
+        }
+        .box29{
+            width: 30%;
+            height: 150px;
+            background-color: whitesmoke;
+            padding: 20px;
+            line-height: 20px;
+            font-size: 18px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, 
+            Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            color:  rgb(1, 1, 79);
+        }
+        .box30{
+            width: 28%;
+            height: 40px;
+            background-color: whitesmoke;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 10px;
+            border-radius: 30px;
+            border: 3px solid  rgb(1, 1, 79);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+             Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        .box31{
+            width: auto;
+            height: 300px;
+            background-color: gainsboro;
+            display: flex;
+        }
+        .box32{
+            width: 60%;
+            height: 300px;
+            background-color:rgb(255, 102, 0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            font-size: 60px;
+            color: white;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+        .box33{
+            width: 60%;
+            height: 300px;
+            background-color: rgba(0, 0, 0, 0.845);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            font-size: 60px;
+            color: white;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+        .box34{
+            width: 30%;
+            height: 40px;
+            background-color: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 15px;
+            border: 3px solid white;
+            border-radius: 20px;
+            font-size: 15px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+             Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        .box35{
+            width: auto;
+            height: 600px;
+            background-color: whitesmoke;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            gap: 20px;
+
+        }
+        .box36{
+            width: 10%;
+            height: 300px;
+            background-color: whitesmoke;
+            font-size: 12px;
+            margin-bottom: 90px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 
+            Oxygen, Ubuntu, Cantarell,
+             'Open Sans', 'Helvetica Neue', sans-serif;
+             margin-right: 30px;
+        }
+        .box37{
+            width: 10%;
+            height: 200px;
+            background-color: whitesmoke;
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-start;
+            padding: 5px;
+            flex-direction: column;
+            margin-bottom: 170px;
+            font-size: 10px
+            
+            
+            
+            
+        }
+        .box38{
+            width: 60%;
+            height: 400px;
+            margin-bottom: 5px;
+            margin-left: 80px;
+            background-color: plum;
+            background-image: url(images/cesomap.JPG);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+       <h5>Unmatched quality, service & value</h5>
+
+        <h1>BATON ROUGE'S<br>EXPERT POWER <br>SPECIALIST_</h1>
+    </div>
+    <div class="box1">
+        <div class="box2">Electrical Contractors in<br> Baton Rouge, LA</div>
+        <div class="box3">Chustz Electric is a commercial electrician conveniently<br>
+            located in Baton Rouge, near Prairieville,
+             Port Allen,<br> Zachary, and Denham Springs, LA.
+        </div>
+    </div>
+    <div class="box4">
+        <div class="box5">Electrical Areas Expertise<br>
+            Commercial & Residential Services</div>
+        <div class="box6"></div>
+        <div class="box7">
+            <div class="box8">Commercial Electric Work</div>
+            <div class="box9">LEARN MORE</div>
+        </div>
+        <br><br><u>________________________________________________________________
+            ____________________________________________________________</u>
+    </div>
+    <div class="box10">
+        <div class="box11">Brands We Carry</div>
+        <div class="box12">
+            <div class="box13"></div>
+            <div class="box14"></div>
+            <div class="box15"></div>
+            <div class="box16"></div>
+        </div>
+    </div>
+    <div class="box17">
+        <div class="box18">Why choose us?</div>
+        <div class="box19">
+            <div class="box20"><h1>24/7</h1><h10>SERVICE</h10></div>
+            <div class="box20"><h1>5 to 10</h1><h10>year warranties</h10></div>
+            <div class="box20"><h1>23+</h1><br><h10>years in business</h10></div>
+            <div class="box20"><h1>40+</h1><br><h10>Louisiana employees</h10></div>
+        </div>
+    </div>
+    <div class="box21">
+        <div class="box22"></div>
+        <div class="box23">
+            <div class="box24">
+                Our company is<br> dedicated to <br>servicing your needs <br>with the highest level 
+                of <br>professionalism.
+            </div>
+            <div class="box25">Our commitment to your satisfaction is the foundation from 
+                which a solid business relationship is built.
+                 We understand the importance of establishing trust in a relationship,
+                  therefore, our company values a relationship built from trust.
+            </div>
+            <div class="box26">ABOUT CHUSTZ ELECTRIC</div>
+        </div>
+    </div>
+    <div class="box27">
+        <div class="box28">Connect with <br>us</div>
+        <div class="box29">
+            We'd love to stay connected with you and keep you up to 
+            date on our latest news and updates. One great way to do that is 
+            by following us on Facebook.<br> By liking and following our Facebook page, 
+            you can keep in touch with us and become a part of our community.
+        </div>
+        <div class="box30">FOLLOW US ON FACEBOOK</div>
+    </div>
+    <div class="box31">
+        <div class="box32">Make a Payment
+            <div class="box34">PAY YOUR BILL</div>
+        </div>
+        <div class="box33">Request an Estimate
+            <div class="box34">GET STARTED</div>
+        </div>
+    </div>
+    <div class="box35">
+        <div class="box36"><b>Contact:</b><br>
+            <b>Email</b> office@cesofla.com<br>
+            <b>Telephone</b> (225) 387-5017<br>
+            <b>Fax</b> (225) 387-5019<br><br>
+            <b>Address:</b>
+            515 Allendale Drive
+            Port Allen, LA 70767‍<br><br>
+            <b>Mailing Address:</b><br>
+            PO Box 654<br>
+            Port Allen, LA 70767
+        </div>
+        <div class="box37">
+            <b>Projects<br><br></b>
+            <b>Services<br><br></b>
+            <b>About<br><br></b>
+            <b>Jobs <br><br></b>
+           <b>Contact <br><br></b>
+        </div>
+        <div class="box38"></div>
+    </div>
+    
+</body>
+</html>
